@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+/.superpowers/
+/contoh jadwal/
+/design/reference/
+__pycache__/
+*.py[cod]

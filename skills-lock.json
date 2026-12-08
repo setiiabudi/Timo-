@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "video-demo": {
+      "commit": "767bfb818880c9f38bb02873d3d67141a3e62250",
+      "computedHash": "c1af3eb95fc289233d0a6dc66eaf85c2f661ccf94c175cfb707e8f91ffcec7cd",
+      "skillPath": "SKILL.md",
+      "source": "nilbuild/video-demo",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

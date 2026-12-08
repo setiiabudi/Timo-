@@ -1,0 +1,225 @@
+:root {
+  --glyph-amber-fill: #fde047;
+  --glyph-amber-stroke: #a16207;
+  --glyph-blue-fill: #60a5fa;
+  --glyph-blue-stroke: #1d4ed8;
+  --glyph-green-fill: #4ade80;
+  --glyph-green-stroke: #15803d;
+  --glyph-violet-fill: #a78bfa;
+  --glyph-violet-stroke: #6d28d9;
+  --glyph-teal-fill: #5eead4;
+  --glyph-teal-stroke: #0f766e;
+  --glyph-indigo-fill: #818cf8;
+  --glyph-indigo-stroke: #4338ca;
+  --glyph-rose-fill: #fda4af;
+  --glyph-rose-stroke: #be123c;
+  --glyph-neutral-stroke: #536487;
+  --glyph-calendar-hook: #1d4ed8;
+  --nav-icon-tasks: #dc2626;
+  --nav-icon-task-center-fill: #fecaca;
+  --nav-icon-learning: #111827;
+  --nav-icon-expenses: #356b9b;
+  --nav-icon-expenses-outline: #356b9b;
+  --nav-icon-wallet-detail: #fff;
+  --nav-icon-settings: #737373;
+  --nav-icon-settings-center: #e5e7eb;
+  --nav-icon-cutout: #fff;
+}
+
+.theme-dark {
+  --glyph-amber-fill: #fde047;
+  --glyph-amber-stroke: #facc15;
+  --glyph-blue-fill: #93c5fd;
+  --glyph-blue-stroke: #60a5fa;
+  --glyph-green-fill: #86efac;
+  --glyph-green-stroke: #4ade80;
+  --glyph-violet-fill: #c4b5fd;
+  --glyph-violet-stroke: #a78bfa;
+  --glyph-teal-fill: #5eead4;
+  --glyph-teal-stroke: #2dd4bf;
+  --glyph-indigo-fill: #a5b4fc;
+  --glyph-indigo-stroke: #818cf8;
+  --glyph-rose-fill: #fda4af;
+  --glyph-rose-stroke: #fb7185;
+  --glyph-neutral-stroke: #c5d3ea;
+  --glyph-calendar-hook: #bfdbfe;
+  --nav-icon-tasks: #fb7185;
+  --nav-icon-task-center-fill: #fda4af;
+  --nav-icon-learning: #f1f5f9;
+  --nav-icon-expenses: #50779f;
+  --nav-icon-expenses-outline: #c6dcf1;
+  --nav-icon-wallet-detail: #fff;
+  --nav-icon-settings: #9ca3af;
+  --nav-icon-settings-center: #374151;
+  --nav-icon-cutout: #142033;
+}
+
+svg.lucide {
+  fill: none;
+  stroke: var(--glyph-neutral-stroke);
+}
+
+button.button-primary svg.lucide {
+  fill: none;
+  stroke: currentColor;
+}
+
+svg.lucide-bell,
+svg.lucide-lightbulb,
+svg.lucide-sun,
+svg.lucide-triangle-alert {
+  fill: var(--glyph-amber-fill);
+  stroke: var(--glyph-amber-stroke);
+}
+
+svg.lucide-calendar-clock,
+svg.lucide-calendar-days,
+svg.lucide-calendar-plus,
+svg.lucide-calendar-range,
+svg.lucide-calculator,
+svg.lucide-code-2,
+svg.lucide-compass,
+svg.lucide-external-link,
+svg.lucide-file-text,
+svg.lucide-file-up,
+svg.lucide-globe,
+svg.lucide-globe-2,
+svg.lucide-map,
+svg.lucide-map-pin,
+svg.lucide-pencil,
+svg.lucide-play,
+svg.lucide-play-circle,
+svg.lucide-refresh-cw,
+svg.lucide-refresh-ccw,
+svg.lucide-search,
+svg.lucide-square-pen,
+svg.lucide-upload,
+svg.lucide-download,
+svg.lucide-copy {
+  fill: var(--glyph-blue-fill);
+  stroke: var(--glyph-blue-stroke);
+}
+
+svg.lucide-check,
+svg.lucide-circle-check,
+svg.lucide-square-check,
+svg.lucide-square-check-big,
+svg.lucide-circle-plus,
+svg.lucide-plus,
+svg.lucide-save,
+svg.lucide-shield-check,
+svg.lucide-list-checks,
+svg.lucide-flask-conical {
+  fill: var(--glyph-green-fill);
+  stroke: var(--glyph-green-stroke);
+}
+
+svg.lucide-book-open,
+svg.lucide-book-open-check,
+svg.lucide-brain,
+svg.lucide-bot,
+svg.lucide-graduation-cap,
+svg.lucide-layers,
+svg.lucide-layers-3,
+svg.lucide-languages,
+svg.lucide-music,
+svg.lucide-palette,
+svg.lucide-sparkles,
+svg.lucide-target {
+  fill: var(--glyph-violet-fill);
+  stroke: var(--glyph-violet-stroke);
+}
+
+svg.lucide-activity,
+svg.lucide-chart-no-axes-column-increasing,
+svg.lucide-receipt-text,
+svg.lucide-trending-up,
+svg.lucide-wallet {
+  fill: var(--glyph-teal-fill);
+  stroke: var(--glyph-teal-stroke);
+}
+
+svg.lucide-briefcase,
+svg.lucide-camera,
+svg.lucide-database,
+svg.lucide-house,
+svg.lucide-key-round,
+svg.lucide-laptop,
+svg.lucide-mail,
+svg.lucide-monitor,
+svg.lucide-moon,
+svg.lucide-settings,
+svg.lucide-user-round {
+  fill: var(--glyph-indigo-fill);
+  stroke: var(--glyph-indigo-stroke);
+}
+
+svg.lucide-log-out,
+svg.lucide-shield-alert,
+svg.lucide-trash-2 {
+  fill: var(--glyph-rose-fill);
+  stroke: var(--glyph-rose-stroke);
+}
+
+svg.lucide-arrow-left,
+svg.lucide-arrow-right,
+svg.lucide-arrow-up,
+svg.lucide-arrow-up-right,
+svg.lucide-chevron-down,
+svg.lucide-chevron-left,
+svg.lucide-chevron-right,
+svg.lucide-circle-help,
+svg.lucide-clock-3,
+svg.lucide-history,
+svg.lucide-info,
+svg.lucide-life-buoy,
+svg.lucide-loader-circle {
+  fill: none;
+  stroke: var(--glyph-neutral-stroke);
+}
+
+.calendar-glyph .calendar-glyph-body {
+  fill: var(--glyph-blue-fill);
+  stroke: var(--glyph-blue-stroke);
+}
+
+.calendar-glyph .calendar-glyph-header {
+  stroke: #fff;
+}
+
+.calendar-glyph .calendar-glyph-hooks {
+  stroke: var(--glyph-calendar-hook);
+}
+
+.calendar-glyph .calendar-glyph-date {
+  fill: #fff;
+  stroke: none;
+}
+
+.calendar-glyph .calendar-glyph-date-muted {
+  fill: #dbeafe;
+}
+
+.analysis-icon {
+  color: var(--glyph-amber-stroke);
+}
+
+svg.nav-icon-tasks,
+svg.nav-icon-learning,
+svg.nav-icon-expenses,
+svg.nav-icon-settings {
+  fill: none;
+  stroke: currentColor;
+}
+
+svg.nav-icon-tasks { color: var(--nav-icon-tasks); }
+svg.nav-icon-learning { color: var(--nav-icon-learning); }
+svg.nav-icon-expenses { color: var(--nav-icon-expenses); }
+svg.nav-icon-settings { color: var(--nav-icon-settings); }
+svg.nav-icon-settings circle { fill: var(--nav-icon-settings-center); }
+svg.nav-icon-expenses .nav-icon-expenses-body {
+  fill: var(--nav-icon-expenses);
+  stroke: var(--nav-icon-expenses-outline);
+}
+svg.nav-icon-expenses .nav-icon-expenses-slot { stroke: var(--nav-icon-wallet-detail); }
+svg.nav-icon-expenses circle { fill: var(--nav-icon-wallet-detail); }
